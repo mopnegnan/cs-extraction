@@ -1,0 +1,30 @@
+{
+  "period": "本周",
+  "total_conversations": 25,
+  "resolved_count": 19,
+  "resolve_rate": "76.0%",
+  "needs_follow_up_count": 4,
+  "category_distribution": {
+    "商品质量问题": 3,
+    "物流配送问题": 3,
+    "优惠券支付": 1,
+    "账号安全": 1,
+    "投诉建议": 4,
+    "退款退货": 7,
+    "产品咨询": 5,
+    "无明确诉求": 1
+  },
+  "sentiment_distribution": {
+    "neutral": 10,
+    "negative": 5,
+    "mixed": 6,
+    "positive": 2,
+    "very_negative": 2
+  },
+  "agent_workload": {
+    "小王": 9,
+    "小李": 8,
+    "小张": 8
+  },
+  "avg_turn_count": 4.56
+}
