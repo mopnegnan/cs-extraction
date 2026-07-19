@@ -3,7 +3,6 @@
 针对"客服主管做周报"场景设计的字段体系。
 每个字段的设计理由见 README.md。
 """
-#github
 from __future__ import annotations
 from enum import Enum
 from typing import Optional
